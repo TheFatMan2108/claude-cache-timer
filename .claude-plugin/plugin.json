@@ -1,0 +1,9 @@
+{
+  "name": "cache-timer",
+  "version": "0.1.0",
+  "license": "MIT",
+  "author": { "name": "TheFatMan2108" },
+  "icon": "./.claude-plugin/icon.png",
+  "description": "Theo dõi thời hạn và chi phí ước tính của prompt cache trong phiên Claude Code, cảnh báo trước 5 phút khi cache sắp nguội.",
+  "types": "./types/index.d.ts"
+}

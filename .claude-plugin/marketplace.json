@@ -1,0 +1,5 @@
+{
+  "name": "claude-cache-timer",
+  "owner": { "name": "TheFatMan2108" },
+  "plugins": [{ "name": "cache-timer", "source": "./" }]
+}
